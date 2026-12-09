@@ -24,26 +24,22 @@ AKIRA was built by a handful of developers, with no off-the-shelf framework. Eve
 
 ## Open source
 
-### [Shared](https://github.com/AKIRA-MC/Shared)
-Profiles, ranks, punishments, guilds, matches and cross-server messaging. The layer every other project depends on.
-
-![commits](https://img.shields.io/github/commit-activity/t/AKIRA-MC/Shared?style=flat-square&label=commits&color=E8213F&labelColor=18181B)
-![last commit](https://img.shields.io/github/last-commit/AKIRA-MC/Shared?style=flat-square&label=last%20commit&color=4A63FF&labelColor=18181B)
-![contributors](https://img.shields.io/github/contributors/AKIRA-MC/Shared?style=flat-square&color=4A63FF&labelColor=18181B)
-
-### [Bukkit Engine](https://github.com/AKIRA-MC/Bukkit-Engine)
-The framework game servers ran on: commands, menus, scoreboards, nametags, client-side entities, moderation.
-
-![commits](https://img.shields.io/github/commit-activity/t/AKIRA-MC/Bukkit-Engine?style=flat-square&label=commits&color=E8213F&labelColor=18181B)
-![last commit](https://img.shields.io/github/last-commit/AKIRA-MC/Bukkit-Engine?style=flat-square&label=last%20commit&color=4A63FF&labelColor=18181B)
-![contributors](https://img.shields.io/github/contributors/AKIRA-MC/Bukkit-Engine?style=flat-square&color=4A63FF&labelColor=18181B)
-
-### [Velocity Engine](https://github.com/AKIRA-MC/Velocity-Engine)
-The proxy plugin: queues, maintenance, routing, friends, guilds and network-wide commands.
-
-![commits](https://img.shields.io/github/commit-activity/t/AKIRA-MC/Velocity-Engine?style=flat-square&label=commits&color=E8213F&labelColor=18181B)
-![last commit](https://img.shields.io/github/last-commit/AKIRA-MC/Velocity-Engine?style=flat-square&label=last%20commit&color=4A63FF&labelColor=18181B)
-![contributors](https://img.shields.io/github/contributors/AKIRA-MC/Velocity-Engine?style=flat-square&color=4A63FF&labelColor=18181B)
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/AKIRA-MC/Shared"><img src="cards/shared.svg" alt="Shared" width="100%" /></a>
+<p align="center"><img src="https://img.shields.io/github/commit-activity/t/AKIRA-MC/Shared?style=flat-square&label=commits&color=E8213F&labelColor=18181B" alt="commits" /> <img src="https://img.shields.io/github/stars/AKIRA-MC/Shared?style=flat-square&label=stars&color=E8213F&labelColor=18181B" alt="stars" /></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/AKIRA-MC/Bukkit-Engine"><img src="cards/bukkit-engine.svg" alt="Bukkit-Engine" width="100%" /></a>
+<p align="center"><img src="https://img.shields.io/github/commit-activity/t/AKIRA-MC/Bukkit-Engine?style=flat-square&label=commits&color=E8213F&labelColor=18181B" alt="commits" /> <img src="https://img.shields.io/github/stars/AKIRA-MC/Bukkit-Engine?style=flat-square&label=stars&color=E8213F&labelColor=18181B" alt="stars" /></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/AKIRA-MC/Velocity-Engine"><img src="cards/velocity-engine.svg" alt="Velocity-Engine" width="100%" /></a>
+<p align="center"><img src="https://img.shields.io/github/commit-activity/t/AKIRA-MC/Velocity-Engine?style=flat-square&label=commits&color=E8213F&labelColor=18181B" alt="commits" /> <img src="https://img.shields.io/github/stars/AKIRA-MC/Velocity-Engine?style=flat-square&label=stars&color=E8213F&labelColor=18181B" alt="stars" /></p>
+</td>
+</tr>
+</table>
 
 All three are MIT-licensed and published as they ran in production: real code from a small team, not a polished framework.
 
