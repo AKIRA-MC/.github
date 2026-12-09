@@ -4,8 +4,7 @@
 
 # AKIRA
 
-**A French Minecraft network, built from scratch between 2023 and 2026.**<br/>
-UHC, Practice, Lobby, and everything that held them together.
+**French Minecraft network, 2023–2026.** UHC, Practice, Lobby.
 
 <br/>
 
@@ -20,30 +19,17 @@ UHC, Practice, Lobby, and everything that held them together.
 
 <br/>
 
-AKIRA was built by a handful of developers, with no off-the-shelf framework. Every server ran on our own engine, every player's profile, rank and sanctions followed them across the network, and the whole thing scaled up and down with CloudNet. The network is closed now, so we're opening its core.
+AKIRA closed in 2026. Rather than leave the code in private repositories, we're publishing the libraries every server on the network was built on.
 
-## Open source
+## Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/AKIRA-MC/Shared"><img src="cards/shared.svg" alt="Shared" width="100%" /></a>
-<p align="center"><img src="https://img.shields.io/github/commit-activity/t/AKIRA-MC/Shared?style=flat-square&label=commits&color=E8213F&labelColor=18181B" alt="commits" /> <img src="https://img.shields.io/github/stars/AKIRA-MC/Shared?style=flat-square&label=stars&color=E8213F&labelColor=18181B" alt="stars" /></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/AKIRA-MC/Bukkit-Engine"><img src="cards/bukkit-engine.svg" alt="Bukkit-Engine" width="100%" /></a>
-<p align="center"><img src="https://img.shields.io/github/commit-activity/t/AKIRA-MC/Bukkit-Engine?style=flat-square&label=commits&color=E8213F&labelColor=18181B" alt="commits" /> <img src="https://img.shields.io/github/stars/AKIRA-MC/Bukkit-Engine?style=flat-square&label=stars&color=E8213F&labelColor=18181B" alt="stars" /></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/AKIRA-MC/Velocity-Engine"><img src="cards/velocity-engine.svg" alt="Velocity-Engine" width="100%" /></a>
-<p align="center"><img src="https://img.shields.io/github/commit-activity/t/AKIRA-MC/Velocity-Engine?style=flat-square&label=commits&color=E8213F&labelColor=18181B" alt="commits" /> <img src="https://img.shields.io/github/stars/AKIRA-MC/Velocity-Engine?style=flat-square&label=stars&color=E8213F&labelColor=18181B" alt="stars" /></p>
-</td>
-</tr>
-</table>
+- **[Shared](https://github.com/AKIRA-MC/Shared)**: profiles, ranks, punishments, guilds, matches, and the Redis messaging between servers.
+- **[Bukkit Engine](https://github.com/AKIRA-MC/Bukkit-Engine)**: the Spigot 1.8.8 framework under every game mode. Commands, menus, scoreboards, nametags, packet-only entities.
+- **[Velocity Engine](https://github.com/AKIRA-MC/Velocity-Engine)**: the proxy plugin. Queues, maintenance, routing, friends, guilds.
 
-All three are MIT-licensed and published as they ran in production: real code from a small team, not a polished framework.
+All MIT. This is production code as it was: no tests, a few hacks, and dependencies on a Maven repository that no longer exists.
 
-## How it fits together
+## Architecture
 
 ```mermaid
 flowchart LR
